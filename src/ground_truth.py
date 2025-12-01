@@ -6,7 +6,7 @@ import time
 from tqdm import tqdm
 
 # Configuration
-API_KEY = "AIzaSyB_MkQYES72sp1t7XbZx_aQvaTxXASDHBQ"
+API_KEY = ""
 INPUT_FILE = "data/clean_articles.csv"
 OUTPUT_FILE = "data/ground_truth.csv"
 SAMPLE_SIZE = 100
@@ -118,3 +118,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
