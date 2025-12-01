@@ -1,0 +1,11 @@
+streamlit
+pandas
+plotly
+vaderSentiment
+transformers
+torch
+scikit-learn
+bertopic
+kaleido
+google-generativeai
+python-Levenshtein
